@@ -1,0 +1,12 @@
+{
+	"core": null,
+	"phpVersion": "7.4",
+	"port": 8892,
+	"testsEnvironment": false,
+	"plugins": [ "./repliva", "https://downloads.wordpress.org/plugin/woocommerce.zip" ],
+	"config": {
+		"WP_DEBUG": true,
+		"WP_DEBUG_DISPLAY": true,
+		"SCRIPT_DEBUG": true
+	}
+}

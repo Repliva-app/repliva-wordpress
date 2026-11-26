@@ -1,0 +1,323 @@
+# Copyright (C) 2026 Repliva
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Repliva Chat 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/repliva\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-25T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: repliva\n"
+
+#: blocks/chat/index.js:28 includes/class-repliva-embed.php:103
+msgid "Chat"
+msgstr ""
+
+#: blocks/chat/index.js:30
+msgid "Height (px)"
+msgstr ""
+
+#: blocks/chat/index.js:40 includes/class-repliva-settings.php:411
+msgid "Language"
+msgstr ""
+
+#: blocks/chat/index.js:43
+msgid "Site setting"
+msgstr ""
+
+#: blocks/chat/index.js:44 includes/class-repliva-settings.php:403
+msgid "English"
+msgstr ""
+
+#: blocks/chat/index.js:45 includes/class-repliva-settings.php:404
+msgid "French"
+msgstr ""
+
+#: blocks/chat/index.js:46 includes/class-repliva-settings.php:405
+msgid "Arabic"
+msgstr ""
+
+#: blocks/chat/index.js:59
+msgid "Repliva Chat"
+msgstr ""
+
+#: blocks/chat/index.js:60
+msgid "The chat shows here on the published page."
+msgstr ""
+
+#: includes/class-repliva-embed.php:91
+msgid "Repliva chat: add your widget key under Settings › Repliva to show the chat here."
+msgstr ""
+
+#: includes/class-repliva-settings.php:36 includes/class-repliva-settings.php:37 includes/class-repliva-settings.php:307
+msgid "Repliva"
+msgstr ""
+
+#: includes/class-repliva-settings.php:52
+msgid "Settings"
+msgstr ""
+
+#: includes/class-repliva-settings.php:91
+msgid "The widget key should look like wc_ followed by 24 letters and numbers. It was not changed."
+msgstr ""
+
+#: includes/class-repliva-settings.php:105
+msgid "The identity verification secret should start with wis_. It was not changed."
+msgstr ""
+
+#: includes/class-repliva-settings.php:167
+msgid "Testing…"
+msgstr ""
+
+#. translators: %s: the chat widget's name.
+#: includes/class-repliva-settings.php:169
+#, php-format
+msgid "Connected to “%s”."
+msgstr ""
+
+#: includes/class-repliva-settings.php:170
+msgid "Could not reach Repliva."
+msgstr ""
+
+#: includes/class-repliva-settings.php:171 includes/class-repliva-settings.php:436
+msgid "Copy"
+msgstr ""
+
+#: includes/class-repliva-settings.php:172
+msgid "Copied"
+msgstr ""
+
+#: includes/class-repliva-settings.php:173
+msgid "Select the text and copy it"
+msgstr ""
+
+#: includes/class-repliva-settings.php:196
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-repliva-settings.php:202
+msgid "Enter a widget key first: wc_ followed by 24 letters and numbers."
+msgstr ""
+
+#: includes/class-repliva-settings.php:235
+msgid "No chat widget has this key. Check it in Repliva under Channels › Website chat."
+msgstr ""
+
+#: includes/class-repliva-settings.php:237
+msgid "This widget does not allow this site. Add this site’s address to its allowed sites in Repliva."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-repliva-settings.php:242
+#, php-format
+msgid "Repliva answered with HTTP %d."
+msgstr ""
+
+#: includes/class-repliva-settings.php:308
+msgid "Your AI assistant on every page of your site."
+msgstr ""
+
+#: includes/class-repliva-settings.php:312
+msgid "Live on your site"
+msgstr ""
+
+#: includes/class-repliva-settings.php:312
+msgid "Not on your site"
+msgstr ""
+
+#: includes/class-repliva-settings.php:331
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-repliva-settings.php:351
+msgid "Chat bubble"
+msgstr ""
+
+#: includes/class-repliva-settings.php:352
+msgid "The Repliva chat in a bubble at the corner of your pages."
+msgstr ""
+
+#: includes/class-repliva-settings.php:355
+msgid "Show the chat bubble"
+msgstr ""
+
+#: includes/class-repliva-settings.php:361
+msgid "Widget key"
+msgstr ""
+
+#: includes/class-repliva-settings.php:364
+msgid "Test connection"
+msgstr ""
+
+#: includes/class-repliva-settings.php:366
+msgid "In Repliva, open Channels › Website chat and copy the data-key from the embed code. Pasting the whole code works too."
+msgstr ""
+
+#: includes/class-repliva-settings.php:372
+msgid "Show it on"
+msgstr ""
+
+#: includes/class-repliva-settings.php:374
+msgid "Every page"
+msgstr ""
+
+#: includes/class-repliva-settings.php:375
+msgid "Only some content types"
+msgstr ""
+
+#: includes/class-repliva-settings.php:385
+msgid "Hide it on these pages"
+msgstr ""
+
+#: includes/class-repliva-settings.php:387
+msgid "One address per line. * matches anything, for example /checkout/* or /landing-*."
+msgstr ""
+
+#: includes/class-repliva-settings.php:390
+msgid "Hide it on phones"
+msgstr ""
+
+#: includes/class-repliva-settings.php:402
+msgid "Automatic (visitor’s browser)"
+msgstr ""
+
+#: includes/class-repliva-settings.php:409
+msgid "Language and behaviour"
+msgstr ""
+
+#: includes/class-repliva-settings.php:418
+msgid "Open the chat when a page loads"
+msgstr ""
+
+#: includes/class-repliva-settings.php:451
+msgid "Identity verification"
+msgstr ""
+
+#: includes/class-repliva-settings.php:451
+msgid "Optional"
+msgstr ""
+
+#: includes/class-repliva-settings.php:452
+msgid "Recognises people who are signed in to this site, so their conversations follow them on every device, and lets your agent look up their orders safely."
+msgstr ""
+
+#: includes/class-repliva-settings.php:455
+msgid "Identity secret"
+msgstr ""
+
+#: includes/class-repliva-settings.php:456
+msgid "Saved. Leave empty to keep it."
+msgstr ""
+
+#: includes/class-repliva-settings.php:457
+msgid "In Repliva, open Channels › Website chat › Identity verification, click “Create secret” and paste it here. It stays on this server and is never sent to browsers."
+msgstr ""
+
+#: includes/class-repliva-settings.php:459
+msgid "Remove the saved secret"
+msgstr ""
+
+#: includes/class-repliva-settings.php:472
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-repliva-settings.php:473
+msgid "Share the cart and the product being viewed"
+msgstr ""
+
+#: includes/class-repliva-settings.php:473
+msgid "Items, total and currency of the cart, and the product name and SKU, so the assistant knows what the customer is looking at."
+msgstr ""
+
+#: includes/class-repliva-settings.php:474
+msgid "Add a Support tab to My Account"
+msgstr ""
+
+#: includes/class-repliva-settings.php:474
+msgid "Customers can chat from their account page."
+msgstr ""
+
+#: includes/class-repliva-settings.php:475
+msgid "Use billing details for signed-in customers"
+msgstr ""
+
+#: includes/class-repliva-settings.php:475
+msgid "Name, email and phone from the billing address. Needs the identity secret."
+msgstr ""
+
+#: includes/class-repliva-settings.php:486
+msgid "Look up a WooCommerce order. Use it before discussing any order, with the order number and, if the customer gave it, the email used at checkout. Share details only when belongsToCustomer is true. Otherwise ask for the email used at checkout and say nothing about the order."
+msgstr ""
+
+#: includes/class-repliva-settings.php:491
+msgid "Order lookup for your agent"
+msgstr ""
+
+#: includes/class-repliva-settings.php:492
+msgid "Your agent can check an order’s status, items and tracking, and only tells customers about their own orders."
+msgstr ""
+
+#: includes/class-repliva-settings.php:496
+msgid "Ready"
+msgstr ""
+
+#: includes/class-repliva-settings.php:496
+msgid "Needs the identity secret"
+msgstr ""
+
+#: includes/class-repliva-settings.php:501
+msgid "Repliva only calls https addresses. Serve this site over https to use order lookup."
+msgstr ""
+
+#: includes/class-repliva-settings.php:505
+msgid "Endpoint"
+msgstr ""
+
+#: includes/class-repliva-settings.php:510
+msgid "Save the identity secret above."
+msgstr ""
+
+#: includes/class-repliva-settings.php:511
+msgid "In Repliva, open Automation › Custom tools and add a tool."
+msgstr ""
+
+#: includes/class-repliva-settings.php:513
+msgid "Name it"
+msgstr ""
+
+#: includes/class-repliva-settings.php:516
+msgid "Method POST, and paste the endpoint above as the address."
+msgstr ""
+
+#: includes/class-repliva-settings.php:517
+msgid "Add two parameters: orderNumber (text, required) and email (text, optional)."
+msgstr ""
+
+#: includes/class-repliva-settings.php:519
+msgid "Use this description, so the agent knows when to call it:"
+msgstr ""
+
+#: includes/class-repliva-settings.php:523
+msgid "Optional: a second tool named my_orders, method POST, no parameters, at the address below, lists a signed-in customer’s five latest orders."
+msgstr ""
+
+#: includes/class-repliva-settings.php:535
+msgid "Chat inside a page"
+msgstr ""
+
+#: includes/class-repliva-settings.php:536
+msgid "For a contact or help page: add the “Repliva Chat” block in the editor, or this shortcode."
+msgstr ""
+
+#. translators: 1: Repliva address, 2: plugin version.
+#: includes/class-repliva-settings.php:551
+#, php-format
+msgid "Connected service: %1$s · Plugin version %2$s"
+msgstr ""
+
+#: includes/class-repliva-woocommerce.php:153 includes/class-repliva-woocommerce.php:166
+msgid "Support"
+msgstr ""
