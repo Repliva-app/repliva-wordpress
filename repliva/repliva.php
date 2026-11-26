@@ -3,7 +3,7 @@
  * Plugin Name:       Repliva Chat
  * Plugin URI:        https://repliva.app
  * Description:       Add the Repliva AI chat to your site: a floating chat bubble, an inline chat block and shortcode, signed-in visitor identity and WooCommerce cart context.
- * Version:           1.0.0
+ * Version:           0.1.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Repliva
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'REPLIVA_VERSION', '1.0.0' );
+define( 'REPLIVA_VERSION', '0.1.0' );
 define( 'REPLIVA_FILE', __FILE__ );
 define( 'REPLIVA_DIR', plugin_dir_path( __FILE__ ) );
 define( 'REPLIVA_URL', plugin_dir_url( __FILE__ ) );

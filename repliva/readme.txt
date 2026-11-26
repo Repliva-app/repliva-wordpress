@@ -4,7 +4,7 @@ Tags: chat, live chat, ai chatbot, customer support, woocommerce
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 0.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -84,10 +84,10 @@ Yes. Filters: `repliva_should_load`, `repliva_user`, `repliva_attributes`, `repl
 
 == Changelog ==
 
-= 1.0.0 =
+= 0.1.0 =
 * First release: chat bubble (standard embed code, with an on/off switch), display rules, signed identity, order lookup for the agent, Repliva Chat block and shortcode, WooCommerce context and My Account tab.
 
 == Upgrade Notice ==
 
-= 1.0.0 =
+= 0.1.0 =
 First release.
